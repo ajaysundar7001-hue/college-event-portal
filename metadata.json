@@ -1,0 +1,6 @@
+{
+  "name": "MSEC Student Cartoon Campus Portal",
+  "description": "A playful, cartoon-themed student companion app for campus life, events, registrations, announcements, and club activities with interactive animated mascot reactions for every action.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
